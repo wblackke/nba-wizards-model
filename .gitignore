@@ -1,0 +1,13 @@
+# Raw cached ESPN JSON payloads (regenerated on demand by src/data.py)
+data/raw/
+
+# Local Reddit export scratch files (docs/index.html is tracked for GitHub Pages)
+exports/
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/

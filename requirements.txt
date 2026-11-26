@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+requests>=2.31
+jupyter>=1.0
+ipykernel>=6.25
+nbformat>=5.9
+nbconvert>=7.10
+pytest>=8.0
